@@ -17,15 +17,16 @@ A professional landing page for Cloudflare Gateway redirects with intelligent AI
 
 ## 🚀 Quick Start
 
-### 1. Install Dependencies
+### 1. Clone and Install
 ```bash
+git clone https://github.com/adz80/cloudflare-gateway-redirect-landing-page.git
+cd cloudflare-gateway-redirect-landing-page
 npm install
 ```
 
-### 2. Configure Account
-Edit `wrangler.toml` and add your Cloudflare account ID:
-```toml
-account_id = "your-account-id-here"
+### 2. Authenticate with Cloudflare
+```bash
+npx wrangler login
 ```
 
 ### 3. Develop Locally
@@ -34,10 +35,12 @@ npm run dev
 # Opens at http://localhost:8787
 ```
 
-### 4. Deploy
+### 4. Deploy to Cloudflare
 ```bash
 npm run deploy
 ```
+
+Your worker will be live at: `https://gateway-redirect-page.YOUR_SUBDOMAIN.workers.dev`
 
 ## 📖 Documentation
 
